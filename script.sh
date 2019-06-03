@@ -1,3 +1,3 @@
 git add .
-git commit -am "update"
+git commit -am "更新图片素材"
 git push
